@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Database
+data.db
+
+# Raw data
+raw_cwa_data.json
+raw_requests.json
+
+# IDE / Editor specific
+.vscode/
+.idea/
